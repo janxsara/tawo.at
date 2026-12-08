@@ -141,14 +141,15 @@ input::placeholder { color: var(--muted); }
 .ticks .mk { font-size: 56px; color: var(--red); }
 .profile-col { flex: 0 1 360px; min-width: 280px; display: flex; justify-content: center; }
 .profile { width: 340px; max-width: 100%; background: var(--paper); border: 1px solid var(--line); border-radius: 28px; overflow: hidden; }
-.photo { position: relative; height: 260px; background: var(--pink); display: flex; align-items: center; justify-content: center; overflow: hidden; }
-.photo .mk { font-size: 360px; color: var(--red); }
+.photo { position: relative; height: 300px; background: var(--pink); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; }
 .photo .ex { position: absolute; top: 14px; left: 14px; background: var(--cream); font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 999px; }
 .profile-body { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 14px; }
 .name { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
 .name b { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; }
 .name span { font-size: 14px; font-weight: 600; color: var(--muted); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.bio { margin: -6px 0 0; font-size: 14px; line-height: 1.4; font-style: italic; color: var(--muted); }
 .chips span { background: var(--cream); border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; font-size: 13px; font-weight: 600; }
 .seeks { font-size: 14px; line-height: 1.4; }
 .seeks span { color: var(--muted); }
@@ -159,6 +160,24 @@ input::placeholder { color: var(--muted); }
 .answer b { font-size: 15px; font-weight: 800; }
 .profile .cta { background: var(--plum); color: var(--cream); border-radius: 999px; padding: 13px 18px; font-size: 15px; font-weight: 700; text-decoration: none; text-align: center; }
 .profile .cta:hover { color: var(--cream); }
+.phone-profile { position: relative; width: 324px; max-width: 100%; padding: 12px; border-radius: 50px; }
+.phone-profile .profile { width: 100%; border: 0; border-radius: 38px; }
+.phone .cam { position: absolute; top: 24px; left: 50%; transform: translateX(-50%); width: 90px; height: 26px; border-radius: 999px; background: var(--plum); z-index: 2; }
+.phone-hero { position: relative; width: 324px; border-radius: 50px; }
+.phone-hero .screen { border-radius: 38px; padding-top: 56px; }
+.photo img { filter: saturate(1.12) contrast(1.06) sepia(0.12) brightness(1.03); }
+.photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(255, 69, 69, 0.28), rgba(255, 184, 220, 0.12) 45%, rgba(255, 184, 220, 0) 70%); mix-blend-mode: soft-light; pointer-events: none; }
+.photo .photo-logo { position: absolute; top: 20px; left: 20px; height: 24px; width: auto; z-index: 1; filter: drop-shadow(0 1px 3px rgba(58, 22, 49, 0.35)); }
+.photo .ex { z-index: 1; }
+.status { position: absolute; top: 26px; left: 40px; right: 34px; height: 22px; display: flex; align-items: center; justify-content: space-between; z-index: 3; font-size: 14px; font-weight: 700; letter-spacing: 0.01em; font-variant-numeric: tabular-nums; }
+.status .sys { display: flex; align-items: center; gap: 5px; }
+.status svg { display: block; fill: currentColor; }
+.status .net { font-size: 11px; font-weight: 800; }
+.phone-hero .status { color: var(--plum); }
+.phone-profile .status { color: var(--cream); filter: drop-shadow(0 1px 2px rgba(58, 22, 49, 0.45)); }
+.phone-profile .photo::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 110px; background: linear-gradient(to bottom, rgba(58, 22, 49, 0.45), rgba(58, 22, 49, 0)); z-index: 1; pointer-events: none; }
+.photo .photo-logo { top: 58px; }
+.phone-profile .photo .ex { top: auto; bottom: 14px; }
 
 /* ---------- Band ---------- */
 .band { background: var(--pink); }
