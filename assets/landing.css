@@ -71,9 +71,10 @@ h1, h2, h3 { font-variation-settings: "opsz" 96; }
 .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 24px; }
 .topbar img { height: 40px; width: auto; display: block; }
 .topbar nav { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
-.topbar nav a { font-size: 16px; font-weight: 600; text-decoration: none; }
-.topbar nav .pill { background: var(--plum); color: var(--cream); font-weight: 700; padding: 12px 22px; border-radius: 999px; }
-.topbar nav .pill:hover { color: var(--cream); }
+.topbar nav a { font-size: 16px; font-weight: 600; text-decoration: none; color: var(--cream); }
+.topbar nav a:hover { color: var(--plum); }
+.topbar nav .pill { background: transparent; color: var(--cream); border: 2px solid var(--cream); font-weight: 700; padding: 10px 20px; border-radius: 999px; }
+.topbar nav .pill:hover { background: var(--cream); color: var(--plum); }
 
 .hero-grid { display: flex; flex-wrap: wrap; gap: 56px; align-items: center; padding-top: 72px; padding-bottom: 96px; }
 .hero-copy { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
