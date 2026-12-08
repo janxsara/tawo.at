@@ -250,3 +250,22 @@ input::placeholder { color: var(--muted); }
   .thanks-main { padding: 40px 20px 56px; }
   .thanks-main > .mk { font-size: 140px; }
 }
+
+/* Couple Mode: Weg als Liste */
+.journey-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.journey-steps li { position: relative; padding: 0 0 18px 34px; font-size: 28px; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; color: var(--cream); }
+.journey-steps li:last-child { padding-bottom: 0; color: var(--pink); }
+.journey-steps li::before { content: ""; position: absolute; left: 0; top: .32em; width: 14px; height: 14px; border-radius: 50%; background: var(--pink); }
+.journey-steps li:not(:last-child)::after { content: ""; position: absolute; left: 6px; top: calc(.32em + 14px); bottom: 0; width: 2px; background: rgba(255,184,220,0.55); }
+
+/* Rosa Streifen mittig */
+.band .wrap { align-items: center; text-align: center; }
+
+/* Handy: obere Leiste in einer Zeile */
+@media (max-width: 600px) {
+  .topbar { flex-wrap: nowrap; padding-top: 18px; }
+  .topbar img { height: 32px; }
+  .topbar nav a:not(.pill) { display: none; }
+  .topbar nav .pill { padding: 8px 16px; font-size: 15px; }
+  .journey-steps li { font-size: 22px; padding-bottom: 14px; }
+}
