@@ -11,20 +11,186 @@
 <meta property="og:image" content="https://tawo.at/assets/icon.png">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="preload" href="assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/landing.css">
 </head>
-<body class="home">
+<body>
+
+<header class="hero">
+  <div class="wrap topbar">
+    <a href="/" aria-label="tawo. Startseite"><img src="assets/tawo-wortmarke-rosa.svg" alt="tawo."></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#so-gehts">So funktioniert’s</a>
+      <a class="pill" href="#warteliste">Warteliste</a>
+    </nav>
+  </div>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="tag">Die Dating-App · bald in Wien, eh klar</span>
+      <h1>Ein Social Game, bei dem du dich verlieben wirst.</h1>
+      <p class="intro">Die Dating-App ohne Swipe-Marathon: Du beantwortest jeden Tag eine Frage – und lernst Menschen über ihre Antworten kennen.</p>
+      <div class="early">
+        <span class="mk" aria-hidden="true"><i class="d"></i><i class="r"></i></span>
+        <p><strong>Früh dabei sein lohnt sich.</strong> Wer auf der Liste steht, ist beim Start in Wien zuerst drin – mit Gründungsmitglied-Badge im Profil.</p>
+      </div>
+
+      <form id="warteliste" class="signup" data-brevo method="POST" action="https://d9de9409.sibforms.com/serve/MUIFAPhzjoxZ6zrbKioN_VkG_K8NqR2YRLKL-QyKt62NiCUcbgQ9tDkrUnL6lELr-SC5b1Doef6guStuPXUSmfTINi0orld55-A2lzrZGf_pAPZjERsA5qR32fofTPug9ekO9VoRWw1ofrnhzhxcOcnnNW1pW0WecgS0OAiYUVN7uTD5kIQYa3JhCzB6DtIEJAfM1usNtVDvzBxCIQ==">
+        <label class="label" for="mail-hero">Deine E-Mail-Adresse</label>
+        <div class="row">
+          <input id="mail-hero" name="EMAIL" type="email" autocomplete="email" placeholder="name@beispiel.at" required>
+          <button class="btn btn-plum" type="submit">Auf die Warteliste</button>
+        </div>
+        <label class="check"><input type="checkbox" name="OPT_IN" value="1" required><span>Ich möchte E-Mails von tawo. zum Start erhalten und habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen. Abmelden geht jederzeit.</span></label>
+        <label class="check"><input type="checkbox" name="UEBER_18" value="1" required><span>Ich bin mindestens 18 Jahre alt.</span></label>
+        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+        <input type="hidden" name="locale" value="de">
+        <p class="form-error" role="alert" hidden>Das hat leider nicht geklappt. Versuch es bitte gleich noch einmal oder trag dich <a href="https://d9de9409.sibforms.com/serve/MUIFAPhzjoxZ6zrbKioN_VkG_K8NqR2YRLKL-QyKt62NiCUcbgQ9tDkrUnL6lELr-SC5b1Doef6guStuPXUSmfTINi0orld55-A2lzrZGf_pAPZjERsA5qR32fofTPug9ekO9VoRWw1ofrnhzhxcOcnnNW1pW0WecgS0OAiYUVN7uTD5kIQYa3JhCzB6DtIEJAfM1usNtVDvzBxCIQ==">direkt hier</a> ein.</p>
+        <p class="fine">Kein Spam. Ehrenwort. Eine Mail, wenn’s losgeht.</p>
+      </form>
+    </div>
+
+    <div class="phone-col" aria-hidden="true">
+      <div class="phone">
+        <div class="screen">
+          <div class="screen-top">
+            <img src="assets/tawo-wortmarke-rot.svg" alt="">
+            <span class="small-muted">heute</span>
+          </div>
+          <div class="q">
+            <span class="small-muted">Daily Take</span>
+            <strong>Glaubst du an die Oliven-Theorie?</strong>
+          </div>
+          <div class="bars">
+            <div class="bar on"><div class="fill" style="width: 54%"></div><div class="txt"><span>Na eh!</span><span>54 %</span></div></div>
+            <div class="bar"><div class="fill" style="width: 46%"></div><div class="txt"><span>Geh bitte.</span><span>46 %</span></div></div>
+          </div>
+          <div class="takes">
+            <div class="take"><span class="mk"><i class="d"></i><i class="r"></i></span><b>Same Take</b><span>Wer sieht’s genauso?</span></div>
+            <div class="take"><span class="mk apart"><i class="d"></i><i class="r"></i></span><b>Different Take</b><span>Wer sieht’s anders?</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
 <main>
-  <img class="logo" src="assets/tawo-wortmarke-rosa.svg" alt="tawo.">
-  <span class="label">Die Dating-App · bald in Wien</span>
-  <h1>Ein Social Game, bei dem du dich verlieben wirst.</h1>
-  <p class="lead">Die Dating-App ohne Swipe-Marathon: Du beantwortest jeden Tag eine Frage und lernst Menschen über ihre Antworten kennen. Wir starten in Wellen – wer früh dabei ist, kommt früh rein.</p>
-  <a class="btn" href="https://d9de9409.sibforms.com/serve/MUIFAPhzjoxZ6zrbKioN_VkG_K8NqR2YRLKL-QyKt62NiCUcbgQ9tDkrUnL6lELr-SC5b1Doef6guStuPXUSmfTINi0orld55-A2lzrZGf_pAPZjERsA5qR32fofTPug9ekO9VoRWw1ofrnhzhxcOcnnNW1pW0WecgS0OAiYUVN7uTD5kIQYa3JhCzB6DtIEJAfM1usNtVDvzBxCIQ==">Platz auf der Warteliste sichern</a>
-  <p class="hint">Ab 18 · für alle Orientierungen · <a href="https://www.instagram.com/tawo.at/">@tawo.at</a></p>
+  <section id="so-gehts" class="wrap steps-sec">
+    <div class="sec-head">
+      <h2 class="h2">Vier Schritte. Null Swipes.</h2>
+      <p class="lead">Statt Profile wegzuwischen, lernst du Menschen über ihre Antworten kennen.</p>
+    </div>
+    <div class="steps">
+      <article class="card">
+        <div class="icon big" aria-hidden="true"><span class="mk open"><i class="r"></i></span></div>
+        <span class="eyebrow">01 · Profil</span>
+        <h3>Zeig, wer du bist.</h3>
+        <p>Fotos, Interessen, was du suchst und was gar nicht geht – plus ein paar Fragen, die mehr verraten als jede Bio.</p>
+      </article>
+      <article class="card">
+        <div class="icon big" aria-hidden="true"><span class="mk apart"><i class="d"></i><i class="r"></i></span></div>
+        <span class="eyebrow">02 · Daily Take</span>
+        <h3>Beantworte die Frage des Tages.</h3>
+        <p>Jeden Tag eine neue Frage für die ganze Community. <br>Danach siehst du, wie ganz Wien antwortet, von Floridsdorf bis Favoriten.</p>
+      </article>
+      <article class="card">
+        <div class="icon big" aria-hidden="true"><span class="mk"><i class="d"></i><i class="r"></i></span></div>
+        <span class="eyebrow">03 · Same oder Different</span>
+        <h3>Triff Leute mit gleichem – oder ganz anderem – Take.</h3>
+        <p>Nicht jede andere Antwort ist ein Dealbreaker. Manchmal ist sie genau der Funke.</p>
+      </article>
+      <article class="card">
+        <div class="icon big" aria-hidden="true"><span class="mk full"><i class="d"></i></span></div>
+        <span class="eyebrow">04 · Guess Your Match</span>
+        <h3>Rate, was dein Match antwortet.</h3>
+        <p>Ihr beantwortet dieselben Fragen, die Antworten zeigen sich erst, wenn beide fertig sind. Nach fünf Fragen ist der Chat frei.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="profil" class="wrap split">
+    <div class="split-copy">
+      <span class="eyebrow">Dein Profil</span>
+      <h2 class="h2">Mehr als ein Foto und ein „Hey“.</h2>
+      <p class="lead">Bei tawo. erstellst du ein richtiges Dating-Profil. Aus deinem Profil und deinen Antworten schlagen wir dir Singles vor, die wirklich zu dir passen könnten – nicht nur optisch.</p>
+      <ul class="ticks">
+        <li><span class="mk" aria-hidden="true"><i class="d"></i><i class="r"></i></span>Fotos und Interessen</li>
+        <li><span class="mk" aria-hidden="true"><i class="d"></i><i class="r"></i></span>Was du suchst – vom Date bis zur Beziehung</li>
+        <li><span class="mk" aria-hidden="true"><i class="d"></i><i class="r"></i></span>Deine Dealbreaker</li>
+        <li><span class="mk" aria-hidden="true"><i class="d"></i><i class="r"></i></span>Rund 15 Fragen, die zeigen, wie du tickst</li>
+      </ul>
+    </div>
+    <div class="profile-col">
+      <div class="profile">
+        <div class="photo" aria-hidden="true">
+          <span class="ex">Beispielprofil</span>
+          <span class="mk"><i class="d"></i><i class="r"></i></span>
+        </div>
+        <div class="profile-body">
+          <div class="name"><b>Lena, 29</b><span>Wien-Neubau</span></div>
+          <div class="chips"><span>Bouldern</span><span>Vinyl</span><span>Kaffee</span></div>
+          <div class="seeks"><span>Sucht:</span> <strong>etwas Ernstes</strong></div>
+          <div class="answer"><span class="mk apart" aria-hidden="true"><i class="d"></i><i class="r"></i></span><span><small>Glaubst du an die Oliven-Theorie?</small><b>Geh bitte. – Different Take</b></span></div>
+          <a class="cta" href="#warteliste">Guess Your Match starten</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <p class="big">Less swiping.<br>More connecting.</p>
+      <p class="sub">Jede Verbindung beginnt mit einer Frage – nicht mit einem „Na, wie geht’s?“.</p>
+    </div>
+  </section>
+
+  <section class="wrap couple">
+    <div class="couple-copy">
+      <span class="eyebrow">Couple Mode</span>
+      <h2 class="h2">Und wenn’s funkt? Dann passt’s eh.</h2>
+      <p class="lead">Gemeinsam wechselt ihr in den Couple Mode. Eure Antworten bleiben, dazu kommen tägliche Fragen und Kartendecks für zwei – vom ersten Match bis zur Beziehung.</p>
+    </div>
+    <div class="couple-art">
+      <div class="journey">
+        <span class="mk" aria-hidden="true"><i class="d"></i><i class="r"></i></span>
+        <p>Discover → Connect → Date → Relationship → Grow</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <img src="assets/tawo-zeichen-rosa.svg" alt="">
+      <h2>One question closer.</h2>
+      <p class="intro">Wer auf der Liste steht, ist beim Start in Wien zuerst drin – mit Gründungsmitglied-Badge.</p>
+      <form class="signup" data-brevo method="POST" action="https://d9de9409.sibforms.com/serve/MUIFAPhzjoxZ6zrbKioN_VkG_K8NqR2YRLKL-QyKt62NiCUcbgQ9tDkrUnL6lELr-SC5b1Doef6guStuPXUSmfTINi0orld55-A2lzrZGf_pAPZjERsA5qR32fofTPug9ekO9VoRWw1ofrnhzhxcOcnnNW1pW0WecgS0OAiYUVN7uTD5kIQYa3JhCzB6DtIEJAfM1usNtVDvzBxCIQ==">
+        <label class="sr-only" for="mail-cta">E-Mail-Adresse</label>
+        <div class="row">
+          <input id="mail-cta" name="EMAIL" type="email" autocomplete="email" placeholder="name@beispiel.at" required>
+          <button class="btn btn-red" type="submit">Auf die Warteliste</button>
+        </div>
+        <label class="check"><input type="checkbox" name="OPT_IN" value="1" required><span>Ich möchte E-Mails von tawo. zum Start erhalten und habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen. Abmelden geht jederzeit.</span></label>
+        <label class="check"><input type="checkbox" name="UEBER_18" value="1" required><span>Ich bin mindestens 18 Jahre alt.</span></label>
+        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+        <input type="hidden" name="locale" value="de">
+        <p class="form-error" role="alert" hidden>Das hat leider nicht geklappt. Versuch es bitte gleich noch einmal oder trag dich <a href="https://d9de9409.sibforms.com/serve/MUIFAPhzjoxZ6zrbKioN_VkG_K8NqR2YRLKL-QyKt62NiCUcbgQ9tDkrUnL6lELr-SC5b1Doef6guStuPXUSmfTINi0orld55-A2lzrZGf_pAPZjERsA5qR32fofTPug9ekO9VoRWw1ofrnhzhxcOcnnNW1pW0WecgS0OAiYUVN7uTD5kIQYa3JhCzB6DtIEJAfM1usNtVDvzBxCIQ==">direkt hier</a> ein.</p>
+      </form>
+    </div>
+  </section>
 </main>
-<footer>
-  <a href="impressum.html">Impressum</a>
-  <a href="datenschutz.html">Datenschutz</a>
+
+<footer class="wrap foot">
+  <img src="assets/tawo-wortmarke-rot.svg" alt="tawo.">
+  <nav aria-label="Rechtliches">
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html">Datenschutz</a>
+    <a href="mailto:hallo@tawo.at">Kontakt</a>
+    <a href="https://www.instagram.com/tawo.at/">Instagram</a>
+  </nav>
+  <p>© 2026 tawo.</p>
 </footer>
+
+<script src="assets/warteliste.js" defer></script>
 </body>
 </html>

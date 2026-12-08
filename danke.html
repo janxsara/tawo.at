@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fast geschafft. Leiwand! – tawo.</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FF4545">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/landing.css">
+</head>
+<body class="thanks">
+<div class="wrap topbar">
+  <a href="/" aria-label="tawo. Startseite"><img src="assets/tawo-wortmarke-rosa.svg" alt="tawo."></a>
+</div>
+
+<main class="thanks-main">
+  <span class="mk" aria-hidden="true"><i class="d"></i><i class="r"></i></span>
+  <h1>Fast geschafft. Leiwand!</h1>
+  <p class="intro">Check kurz dein Postfach und bestätige deine E-Mail-Adresse – dann ist dein Platz auf der Warteliste fix. Nichts da? Schau auch im Spam-Ordner nach.</p>
+
+  <div class="box">
+    <span class="badge"><span class="mk" aria-hidden="true"><i class="d"></i><i class="r"></i></span><span><b>Gründungsmitglied</b><small>Since day one</small></span></span>
+    <p>Wer auf der Liste steht, ist beim Start in Wien zuerst drin – mit Gründungsmitglied-Badge im Profil.</p>
+    <div class="rule"></div>
+    <h2>Erzähl’s weiter</h2>
+    <p>Kennst du jemanden, der vom Swipen genug hat? Schick ihm oder ihr tawo.at.</p>
+    <div class="share">
+      <a class="btn-line" href="https://wa.me/?text=Kennst%20du%20schon%20tawo.%3F%20Die%20Dating-App%20ohne%20Swipe-Marathon%2C%20bald%20in%20Wien%3A%20https%3A%2F%2Ftawo.at">Per WhatsApp teilen</a>
+      <button class="btn-line" type="button" id="copy">Link teilen</button>
+      <a class="btn-line" href="https://www.instagram.com/tawo.at/">@tawo.at folgen</a>
+    </div>
+    <span class="copied" id="copied" role="status"></span>
+  </div>
+
+  <a class="back" href="/">Zurück zur Startseite</a>
+</main>
+
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var status = document.getElementById('copied');
+  var link = 'https://tawo.at';
+  if (navigator.share) {
+    navigator.share({ title: 'tawo.', text: 'Die Dating-App ohne Swipe-Marathon, bald in Wien', url: link }).catch(function () {});
+    return;
+  }
+  navigator.clipboard.writeText(link).then(function () {
+    status.textContent = 'Link kopiert!';
+  }, function () {
+    status.textContent = 'Der Link lautet: tawo.at';
+  });
+});
+</script>
+</body>
+</html>
