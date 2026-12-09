@@ -400,3 +400,28 @@ button.bar:disabled { cursor: default; }
 
 /* Profilkarte wieder mit großem Foto oben: Statusleiste hell auf dem Foto */
 .phone-profile .status { color: var(--cream); filter: drop-shadow(0 1px 2px rgba(58, 22, 49, 0.45)); }
+
+/* ===== Checkboxen als tawo-Schalter =====
+   Aus: Punkt und Ring getrennt. An: Punkt rutscht zum Ring – wie im tawo-Zeichen.
+   Das Eingabefeld bleibt eine echte Checkbox (gleicher Name, Wert, Pflichtfeld). */
+.check input[type=checkbox] {
+  --track: transparent; --edge: var(--plum); --mk: var(--pink); --dot-x: 4px;
+  -webkit-appearance: none; appearance: none;
+  flex: 0 0 46px; width: 46px; height: 26px; margin: -4px 0 0;
+  border: 2px solid var(--edge); border-radius: 999px; cursor: pointer;
+  background-color: var(--track);
+  background-image:
+    radial-gradient(circle, transparent 0 3.6px, var(--mk) 4px 6.6px, transparent 7px),
+    radial-gradient(circle, var(--mk) 0 6.6px, transparent 7px);
+  background-size: 14px 14px, 14px 14px;
+  background-repeat: no-repeat;
+  background-position: 24px 4px, var(--dot-x) 4px;
+  transition: background-position .25s ease, background-color .2s ease;
+}
+.check input[type=checkbox]:checked { --track: var(--plum); --dot-x: 15px; }
+.check input[type=checkbox]:focus-visible { outline: 3px solid var(--plum); outline-offset: 2px; }
+.final .check input[type=checkbox] { --edge: var(--cream); --mk: var(--pink); }
+.final .check input[type=checkbox]:checked { --track: var(--pink); --edge: var(--pink); --mk: var(--red); }
+.final .check input[type=checkbox]:focus-visible { outline-color: var(--pink); }
+.check { align-items: flex-start; }
+@media (prefers-reduced-motion: reduce) { .check input[type=checkbox] { transition: none; } }
