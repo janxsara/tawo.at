@@ -18,7 +18,7 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/landing.css?v=4">
+<link rel="stylesheet" href="assets/landing.css?v=5">
 </head>
 <body>
 
@@ -52,28 +52,34 @@
         <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
         <input type="hidden" name="locale" value="de">
         <p class="form-error" role="alert" hidden>Das hat leider nicht geklappt. Versuch es bitte gleich noch einmal oder trag dich <a href="https://d9de9409.sibforms.com/serve/MUIFAPhzjoxZ6zrbKioN_VkG_K8NqR2YRLKL-QyKt62NiCUcbgQ9tDkrUnL6lELr-SC5b1Doef6guStuPXUSmfTINi0orld55-A2lzrZGf_pAPZjERsA5qR32fofTPug9ekO9VoRWw1ofrnhzhxcOcnnNW1pW0WecgS0OAiYUVN7uTD5kIQYa3JhCzB6DtIEJAfM1usNtVDvzBxCIQ==">direkt hier</a> ein.</p>
-        <p class="fine">Kein Spam. Ehrenwort. Eine Mail, wenn’s losgeht.</p>
+        <p class="fine">Kein Spam. Nur Neuigkeiten zu tawo. Abmelden jederzeit.</p>
       </form>
+      <p class="follow">Noch nicht so weit? Folg uns für die Frage des Tages: <a href="https://www.instagram.com/tawo.at/" target="_blank" rel="noopener">@tawo.at</a></p>
     </div>
 
-    <div class="phone-col" aria-hidden="true">
+    <div class="phone-col">
       <div class="phone phone-hero">
-        <span class="cam"></span>
+        <span class="cam" aria-hidden="true"></span>
         <div class="status" aria-hidden="true"><span class="time">19:30</span><span class="sys"><svg class="signal" viewBox="0 0 17 11" width="17" height="11"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg><span class="net">5G</span><svg class="battery" viewBox="0 0 26 12" width="26" height="12"><rect x="0.5" y="0.5" width="22" height="11" rx="3.2" fill="none" stroke="currentColor" stroke-opacity="0.45"/><rect x="2" y="2" width="15" height="8" rx="2"/><path d="M24 4v4c.9-.3 1.5-1.1 1.5-2s-.6-1.7-1.5-2z" fill-opacity="0.45"/></svg></span></div>
         <div class="screen">
           <div class="screen-top">
             <img src="assets/tawo-wortmarke-rot.svg" alt="">
-            <span class="small-muted">heute</span>
+            <span class="sample">Beispielfrage</span>
           </div>
           <div class="q">
             <span class="q-label"><span class="small-muted">Daily Take</span><span class="cat-label">No Bullshit</span></span>
             <strong>Bist du über deinen Ex hinweg?</strong>
           </div>
-          <div class="bars">
-            <div class="bar on"><div class="fill" style="width: 54%"></div><div class="txt"><span>Na eh!</span><span>54 %</span></div></div>
-            <div class="bar"><div class="fill" style="width: 46%"></div><div class="txt"><span>Geh bitte.</span><span>46 %</span></div></div>
+          <p class="poll-hint" hidden>Tipp deine Antwort an</p>
+          <div class="bars" id="poll">
+            <button type="button" class="bar on" data-pct="54"><span class="fill" style="width: 54%"></span><span class="txt"><span>Na eh!</span><span class="pct">54 %</span></span></button>
+            <button type="button" class="bar" data-pct="46"><span class="fill" style="width: 46%"></span><span class="txt"><span>Geh bitte.</span><span class="pct">46 %</span></span></button>
           </div>
-          <div class="takes">
+          <div class="poll-cta" hidden aria-live="polite">
+            <p>Willst du wissen, wer so tickt wie du?</p>
+            <a class="btn btn-plum" href="#warteliste" id="poll-go">Platz sichern</a>
+          </div>
+          <div class="takes" aria-hidden="true">
             <div class="take"><span class="mk"><i class="d"></i><i class="r"></i></span><b>Same Take</b><span>Wer sieht’s genauso?</span></div>
             <div class="take"><span class="mk apart"><i class="d"></i><i class="r"></i></span><b>Different Take</b><span>Wer sieht’s anders?</span></div>
           </div>
@@ -98,7 +104,7 @@
       <article class="kind kind-nobs">
         <span class="kind-label">No Bullshit</span>
         <h3>Die Fragen, die alle wissen wollen.</h3>
-        <p class="kind-q">„Wie viel verdienst du – ungefähr?“</p>
+        <p class="kind-q">„Wann hast du zuletzt jemanden geghostet – und warum?“</p>
       </article>
       <article class="kind kind-treat">
         <span class="kind-label">Treat me right</span>
@@ -184,24 +190,15 @@
     </div>
   </section>
 
-  <section class="wrap couple">
-    <div class="couple-copy">
-      <span class="eyebrow">Couple Mode</span>
-      <h2 class="h2">Und wenn’s funkt? Dann passt’s eh.</h2>
-      <p class="lead">Zu zweit wechselt ihr in den Couple Mode: neue Fragen für euch beide, vom ersten Date bis zur Beziehung.</p>
-    </div>
-    <div class="couple-art">
-      <div class="journey">
-        <span class="mk" aria-hidden="true"><i class="d"></i><i class="r"></i></span>
-        <ol class="journey-steps">
-          <li>Discover</li>
-          <li>Connect</li>
-          <li>Date</li>
-          <li>Relationship</li>
-          <li>Grow</li>
-        </ol>
-      </div>
-    </div>
+  <section id="sicherheit" class="wrap safety">
+    <span class="eyebrow">Sicherheit</span>
+    <h2 class="h2">Sicher von Anfang an.</h2>
+    <p class="lead">Dating soll aufregend sein – nicht unangenehm.</p>
+    <ul class="ticks">
+      <li><span class="mk" aria-hidden="true"><i class="d"></i><i class="r"></i></span>Chatten erst nach ein paar gemeinsamen Fragen – keine ungefragten Nachrichten.</li>
+      <li><span class="mk" aria-hidden="true"><i class="d"></i><i class="r"></i></span>Fotos werden geprüft.</li>
+      <li><span class="mk" aria-hidden="true"><i class="d"></i><i class="r"></i></span>Melden und Blockieren mit einem Tipp.</li>
+    </ul>
   </section>
 
   <section id="faq" class="wrap faq">
@@ -243,6 +240,7 @@
         <input type="hidden" name="locale" value="de">
         <p class="form-error" role="alert" hidden>Das hat leider nicht geklappt. Versuch es bitte gleich noch einmal oder trag dich <a href="https://d9de9409.sibforms.com/serve/MUIFAPhzjoxZ6zrbKioN_VkG_K8NqR2YRLKL-QyKt62NiCUcbgQ9tDkrUnL6lELr-SC5b1Doef6guStuPXUSmfTINi0orld55-A2lzrZGf_pAPZjERsA5qR32fofTPug9ekO9VoRWw1ofrnhzhxcOcnnNW1pW0WecgS0OAiYUVN7uTD5kIQYa3JhCzB6DtIEJAfM1usNtVDvzBxCIQ==">direkt hier</a> ein.</p>
       </form>
+      <p class="follow">Noch nicht so weit? Folg uns für die Frage des Tages: <a href="https://www.instagram.com/tawo.at/" target="_blank" rel="noopener">@tawo.at</a></p>
     </div>
   </section>
 </main>
@@ -258,6 +256,40 @@
   <p>© 2026 tawo.</p>
 </footer>
 
-<script src="assets/warteliste.js?v=4" defer></script>
+<script src="assets/warteliste.js?v=5" defer></script>
+<script>
+(function () {
+  var poll = document.getElementById('poll');
+  if (!poll) return;
+  var screen = poll.closest('.screen');
+  var bars = poll.querySelectorAll('.bar');
+  var hint = screen.querySelector('.poll-hint');
+  var cta = screen.querySelector('.poll-cta');
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  screen.classList.add('poll-ready');
+  hint.hidden = false;
+  bars.forEach(function (bar) {
+    bar.classList.remove('on');
+    bar.setAttribute('aria-pressed', 'false');
+    bar.addEventListener('click', function () {
+      if (screen.classList.contains('poll-done')) return;
+      bar.classList.add('on');
+      bar.setAttribute('aria-pressed', 'true');
+      screen.classList.add('poll-done');
+      hint.hidden = true;
+      bars.forEach(function (b) { b.disabled = b !== bar; });
+      cta.hidden = false;
+    });
+  });
+  document.getElementById('poll-go').addEventListener('click', function (event) {
+    var form = document.getElementById('warteliste');
+    var mail = document.getElementById('mail-hero');
+    if (!form || !mail) return;
+    event.preventDefault();
+    form.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'center' });
+    mail.focus({ preventScroll: true });
+  });
+})();
+</script>
 </body>
 </html>

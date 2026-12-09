@@ -340,3 +340,46 @@ input::placeholder { color: var(--muted); }
   .faq summary { font-size: 17px; }
   .journey-steps li { font-size: 24px; }
 }
+
+/* ===== Daily Take zum Mitmachen ===== */
+.sample { font-size: 11px; font-weight: 700; color: var(--plum); background: var(--pink); padding: 4px 9px; border-radius: 999px; }
+button.bar { display: block; width: 100%; padding: 0; margin: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; -webkit-appearance: none; appearance: none; }
+button.bar .fill, button.bar .txt { display: flex; }
+button.bar .txt { width: 100%; }
+button.bar:focus-visible { outline: 3px solid var(--plum); outline-offset: 2px; }
+button.bar:disabled { cursor: default; }
+.poll-hint { margin: -10px 0 -12px; font-size: 12px; font-weight: 700; color: var(--deep); }
+.poll-ready .bar .fill { transform: scaleX(0); transform-origin: left center; }
+.poll-ready .bar .pct { opacity: 0; }
+.poll-ready:not(.poll-done) .bar:hover { border-color: var(--plum); }
+.poll-done .bar .fill { transform: scaleX(1); transition: transform .7s cubic-bezier(.2,.7,.2,1); }
+.poll-done .bar .pct { opacity: 1; transition: opacity .4s ease .35s; }
+.poll-done .bar:not(.on) { opacity: .75; }
+.poll-done .takes { display: none; }
+.poll-cta { display: flex; flex-direction: column; gap: 12px; animation: pollIn .45s ease both; }
+.poll-cta[hidden] { display: none; }
+.poll-cta p { margin: 0; font-size: 18px; line-height: 1.2; font-weight: 800; letter-spacing: -0.01em; }
+.poll-cta .btn { text-align: center; text-decoration: none; }
+@keyframes pollIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .poll-done .bar .fill, .poll-done .bar .pct { transition: none; }
+  .poll-cta { animation: none; }
+}
+
+/* ===== Noch nicht so weit? ===== */
+.follow { margin: 0; font-size: 14px; line-height: 1.45; color: var(--plum); }
+.follow a { font-weight: 700; color: var(--deep); }
+.hero .follow a { color: var(--plum); }
+.hero .follow a:hover { color: var(--plum); text-decoration-thickness: 2px; }
+.final .follow { color: var(--cream); }
+.final .follow a { color: var(--pink); }
+
+/* ===== Sicherheit ===== */
+.safety { padding-top: 96px; padding-bottom: 32px; display: flex; flex-direction: column; gap: 18px; }
+.safety .lead { max-width: 540px; }
+.safety .ticks { margin-top: 6px; }
+@media (max-width: 600px) {
+  .safety { padding-top: 56px; padding-bottom: 8px; }
+  .safety .ticks li { align-items: flex-start; }
+  .safety .ticks .mk { margin-top: 6px; }
+}
